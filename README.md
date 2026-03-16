@@ -1,0 +1,1 @@
+# z-algorithm-py\nZero-dependency Python implementation.\n
